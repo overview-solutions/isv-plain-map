@@ -18,7 +18,7 @@ const IMAGE_BASE_URL = 'https://github.com/overview-solutions/RemoteMonitorMap/r
 
 var map = new mapboxgl.Map({
     container: 'map',
-    style: 'mapbox://styles/earthadam/clz4ne82p02ig01pebh0scaz9',
+    style: 'mapbox://styles/earthadam/cmfn21oly009001r8bx6wd8rb',
     projection: 'mercator', // Default to Mercator
     center: [13.902049, 3.489016],
     zoom: 2
