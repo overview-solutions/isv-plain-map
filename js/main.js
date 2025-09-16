@@ -119,6 +119,30 @@ map.on('load', function() {
         popup.remove();
     });
     
+    // Toggle overlays (text box and legend) and the points layer with the "l" key
+    let uiAndPointsVisible = true;
+
+    function setElementDisplay(elementId, shouldShow) {
+        var el = document.getElementById(elementId);
+        if (!el) return;
+        el.style.display = shouldShow ? '' : 'none';
+    }
+
+    function setSitesLayerVisibility(shouldShow) {
+        if (map.getLayer('sites')) {
+            map.setLayoutProperty('sites', 'visibility', shouldShow ? 'visible' : 'none');
+        }
+    }
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'l' || e.key === 'L') {
+            uiAndPointsVisible = !uiAndPointsVisible;
+            setElementDisplay('features', uiAndPointsVisible);
+            setElementDisplay('legend', uiAndPointsVisible);
+            setSitesLayerVisibility(uiAndPointsVisible);
+        }
+    });
+
     map.resize();
 });
 
