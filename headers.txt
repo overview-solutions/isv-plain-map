@@ -1,0 +1,17 @@
+HTTP/2 200 
+content-type: image/png
+content-length: 1547252
+date: Tue, 16 Sep 2025 21:55:36 GMT
+etag: "d2a37a4882910ed2e5ea3332f8b3038a7002027a2210c1a9e5538e5d15aac46f"
+x-powered-by: Express
+access-control-allow-origin: *
+access-control-allow-methods: GET
+cache-control: max-age=43200,s-maxage=7200
+x-rate-limit-limit: 1250
+x-rate-limit-interval: 60
+x-cache: Miss from cloudfront
+via: 1.1 30dc54066252ce01682df0394718d89c.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P7
+alt-svc: h3=":443"; ma=86400
+x-amz-cf-id: 2r5StFaTnoQvThwUafBhvNa1vWFZdWMf85n4K6cNq4jzbyQl4ktrAw==
+

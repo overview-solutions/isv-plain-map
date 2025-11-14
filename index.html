@@ -5,18 +5,13 @@
     <title>Remote Monitoring Map using Mapbox</title>
     <link rel="stylesheet" href="css/main.css">
     <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no">
-    <link href="https://api.mapbox.com/mapbox-gl-js/v2.11.0/mapbox-gl.css" rel="stylesheet">
-    <script src="https://api.mapbox.com/mapbox-gl-js/v2.11.0/mapbox-gl.js"></script>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://api.mapbox.com; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://api.mapbox.com; img-src 'self' data: blob: https://api.mapbox.com https://*.tiles.mapbox.com https://github.com https://raw.githubusercontent.com; connect-src 'self' https://api.mapbox.com https://events.mapbox.com https://*.tiles.mapbox.com https://raw.githubusercontent.com; font-src 'self' data: https://api.mapbox.com;">
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.5.2/mapbox-gl.css" rel="stylesheet">
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.5.2/mapbox-gl.js"></script>
 </head>
 <body>
     <div data-tap-disabled="true">
     <div id='map'></div>
-    </div>
-    <div class='map-overlay' id='features'>
-        <h2>IEEE Smart Village Map</h2>
-        <div id='pd'>
-            <p>Hover over a point to see details on each site.</p>
-        </div>
     </div>
     <div class='map-overlay' id='legend'></div>
     <button id="toggleProjection">Toggle Projection</button>
